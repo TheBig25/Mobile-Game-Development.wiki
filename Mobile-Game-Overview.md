@@ -13,5 +13,5 @@ The specific mobile feature that the game will be using is the device's accelero
 
 ## Wireframe
 <pre>
-<img width="469" height="215" alt="image" src="https://github.com/user-attachments/assets/05ba9f23-a497-4517-a464-9128f4371fa2" />
+<img width="1200" height="900" alt="image" src="https://github.com/user-attachments/assets/61bf4da2-8b85-464c-8a16-5e968b4d27b7" />
 </pre>
