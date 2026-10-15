@@ -10,3 +10,8 @@ Upon starting the game, the player will have to reflect each square as it comes 
 
 ## Control Scheme and Orientation
 The specific mobile feature that the game will be using is the device's accelerometer. Tilting the phone away from the player should move the player's paddle upwards, and tilting it towards the player moves the player's paddle down. In addition, the sensitivity can also be changed in an options menu. The game will be Landscape as well.
+
+## Wireframe
+<pre>
+<img width="469" height="215" alt="image" src="https://github.com/user-attachments/assets/05ba9f23-a497-4517-a464-9128f4371fa2" />
+</pre>
