@@ -12,12 +12,12 @@ Upon starting the game, the player will have to reflect each square as it comes 
 The specific mobile feature that the game will be using is the device's accelerometer. Tilting the phone away from the player should move the player's paddle upwards, and tilting it towards the player moves the player's paddle down. In addition, the sensitivity can also be changed in an options menu. In addition, the game can be played using touch-controls, where the player can drag their finger up and down to control the paddle. Furthermore, the player will have the ability to re-centre the paddle if their phone orientation changes. The game will be Landscape as well. 
 
 ## Wireframe
-Title Screen + Main Gameplay
+Title Screen + Settings
 <pre>
-<img width="1200" height="auto" alt="image" src="https://github.com/user-attachments/assets/61bf4da2-8b85-464c-8a16-5e968b4d27b7" />
+<img width="1200" height="900" alt="674074927-61bf4da2-8b85-464c-8a16-5e968b4d27b7" src="https://github.com/user-attachments/assets/dcacc51d-dffa-4718-8d67-7a2575269813" />
 </pre>
 
-Control Schemes
+Main Gameplay + Control Schemes
 <pre>
 <img width="985" height="auto" alt="image" src="https://github.com/user-attachments/assets/44836791-cd1a-4c55-b529-0c48b2c4c6b2" />
 </pre>
