@@ -27,3 +27,12 @@ Each of the tests were done on both a Samsung Galaxy S23 phone, as well as a Sam
 | 1   | Home button        | After waiting 30 seconds after pressing the home button, the game should be paused. Resuming the game continues it as normal. | Game is paused, continue resumes it.                    | Game is paused, continue resumes it.                    | X      | N/A    |
 | 2   | Lock/Unlock        | Locking and unlocking the screen should pause the game.                                                                       | Game pauses after phone is locked.                      | Game pauses after phone is locked.                      | X      | N/A    |
 | 3   | Notification shade | Pulling down the notification shade mid-run should pause the game during gameplay.                                            | Game is paused after pulling up the notification shade. | Game is paused after pulling up the notification shade. | X      | N/A    |
+
+## Tests done during gameplay
+| No. | Test Details            | Expected Result                                                               | Phone Result                           | Tablet Result                                            | Fault? | Action                                                                              |
+|-----|-------------------------|-------------------------------------------------------------------------------|----------------------------------------|----------------------------------------------------------|--------|-------------------------------------------------------------------------------------|
+| 1   | Touch controls          | Swiping up and down moves the player up and down.                             | Player moves up and down upon swiping. | Player moves up and down upon swiping.                   | X      | N/A                                                                                 |
+| 2   | Gyro movement up/down   | When tilting the device forwards and backwards, the player moves up and down. | Player moves up and down when tilting. | The player moves up and down, but they are very jittery. | ✔      | Player's comfortable tilt/deadzone/smoothing setting needs to be adjusted in Unity. |
+| 3   | Gyro sensitivity change | Increasing the sensitivity changes the player's gyro sensitivity.             | Sensitivity increases and decreases.   | Sensitivity increases and decreases.                     | X      | N/A                                                                                 |
+
+## Tests done on the options screen
